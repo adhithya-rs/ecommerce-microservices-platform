@@ -1,0 +1,25 @@
+# build output and dependencies
+target/
+node_modules/
+build/
+dist/
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+# secrets and local config
+.env
+.env.*
+!.env.example
+certs/
+*.pem
+*.key
+*.p12
+*.jks
+# misc
+HELP.md
+*.log
+.DS_Store
